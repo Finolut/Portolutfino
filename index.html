@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#work">Work Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO / SLIDER -->
+  <section id="home" class="hero" aria-label="Intro">
+    <div class="hero-left">
+      <h1 class="hero-name">Lutfino Athallah Pratama</h1>
+      <p class="hero-role">Frontend Developer And Backend Developer</p>
+
+    </div>
+
+    <div class="hero-right">
+      <a href="CV/myporto.jpg" download class="download-btn" aria-label="Download CV">Download CV</a>
+      <img class="hero-photo" src="img/profile.jpg" alt="Profile photo" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <p class="about-lead">
+        Saya Lutfino Athallah Pratama—penggemar detail yang senang merangkai
+        antarmuka rapi, API yang bersih, dan sistem yang bisa diandalkan. Saya
+        menikmati proses dari meriset kebutuhan, merancang solusi, hingga
+        mengirimkan produk yang terasa “click” saat dipakai.
+      </p>
+      <p>
+        Latar belakang saya di Informatika ditempa lewat proyek web dan mobile,
+        kolaborasi berbasis Agile, serta pengalaman magang sebagai IT Support di
+        RSAL Surabaya yang mengasah insting problem-solving. Saya nyaman dengan
+        Java, Python, dan PHP, serta senang membangun dengan React, Laravel,
+        HTML/CSS—didukung MySQL & PostgreSQL untuk urusan data.
+      </p>
+      <p class="about-note">
+        Misi saya sederhana: membangun pengalaman yang cepat, jelas, dan ramah
+        pengguna. Jika kamu punya ide—ayo wujudkan bersama.
+      </p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span>2023 - Present</span>
+        <h3>Informatics Engineering - University Airlangga</h3>
+        <p>Focus on Software Development & Artificial Intelligence.</p>
+      </div>
+      <div class="timeline-item">
+        <span>2019 - 2022</span>
+        <h3>Computer and Network Engineering - SMK Antartika 2 Sidoarjo</h3>
+        <p>Computer hardware, networking and troubleshooting</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section id="work">
+    <h2>Work Experience</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>IT Support</h3>
+        <span>2022 - 2022</span>
+        <p>assisting in troubleshooting and handling Rumah Sakit Angkatan Laut (RSAL Surabaya)servers</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" aria-label="Skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <img src="img/icons/python.jpg" alt="Python logo" />
+        <span>Python</span>
+      </div>
+      <div class="skill-item">
+        <img src="img/icons/javascript.jpg" alt="JavaScript logo" />
+        <span>JavaScript</span>
+      </div>
+      <div class="skill-item">
+        <img src="img/icons/html5.jpg" alt="HTML5 logo" />
+        <span>HTML</span>
+      </div>
+      <div class="skill-item">
+        <img src="img/icons/css3.jpg" alt="CSS3 logo" />
+        <span>CSS</span>
+      </div>
+      <div class="skill-item">
+        <img src="img/icons/sql.jpg" alt="SQL logo" />
+        <span>SQL</span>
+      </div>
+      <div class="skill-item">
+        <img src="img/icons/bootstrap.jpg" alt="Bootstrap logo" />
+        <span>Bootstrap</span>
+      </div>
+      <div class="skill-item">
+        <img src="img/icons/react.jpg" alt="React logo" />
+        <span>React</span>
+      </div>
+      <div class="skill-item">
+        <img src="img/icons/tailwind.jpg" alt="Tailwind CSS logo" />
+        <span>Tailwind</span>
+      </div>
+        <div class="skill-item">
+        <img src="img/icons/github.png" alt="Tailwind CSS logo" />
+        <span>Github</span>
+      </div>
+        <div class="skill-item">
+        <img src="img/icons/golang.png" alt="Tailwind CSS logo" />
+        <span>Go Lang</span>
+      </div>
+        <div class="skill-item">
+        <img src="img/icons/php.png" alt="Tailwind CSS logo" />
+        <span>PHP</span>
+      </div>
+        <div class="skill-item">
+        <img src="img/icons/kotlin.png" alt="Tailwind CSS logo" />
+        <span>Kotlin</span>
+      </div>
+        <div class="skill-item">
+        <img src="img/icons/java.png" alt="Tailwind CSS logo" />
+        <span>Java</span>
+      </div>
+        <div class="skill-item">
+        <img src="img/icons/c.png" alt="Tailwind CSS logo" />
+        <span>C#</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-carousel" aria-label="Projects carousel">
+      <div class="projects-track" id="projectsTrack" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Project items">
+        <article class="project-card">
+          <img src="img/proj1 (1).jpg" alt="Project One screenshot" />
+          <h3>Project One</h3>
+          <p>Deskripsi singkat tentang apa yang dikerjakan dan hasilnya.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="img/proj1 (2).jpg" alt="Project Two screenshot" />
+          <h3>Project Two</h3>
+          <p>Highlight fitur utama dan teknologi yang digunakan.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="img/proj1 (3).jpg" alt="Project Three screenshot" />
+          <h3>Project Three</h3>
+          <p>Peran kamu, tujuan project, dan dampaknya.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="img/proj1 (2).jpg" alt="Project Two screenshot" />
+          <h3>Project Two</h3>
+          <p>Highlight fitur utama dan teknologi yang digunakan.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="img/proj1 (3).jpg" alt="Project Three screenshot" />
+          <h3>Project Three</h3>
+          <p>Peran kamu, tujuan project, dan dampaknya.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="img/proj1 4.jpg" alt="Project Four screenshot" />
+          <h3>Project Four</h3>
+          <p>Ringkas dan jelas, fokus pada value yang diberikan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact me</h3>
+        <form class="newsletter" onsubmit="event.preventDefault(); alert('Terima kasih! Langganan kamu tercatat.');">
+          <label for="newsletter-email" class="sr-only">Your Email Address</label>
+          <input id="newsletter-email" type="email" placeholder="Your Email Address" required aria-label="Your Email Address" />
+          <button type="submit" class="btn-outline">Send</button>
+        </form>
+      </div>
+
+      <div class="footer-col">
+        <h3>My Address</h3>
+        <address class="footer-address">
+Address : Kramat Jegu, Sidoarjo
+        </address>
+                <address class="footer-address">
+          Phone : +62 895 3671 85766
+        </address>
+                <address class="footer-address">
+Email : finolut@mail.com
+        </address>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path fill="#ffffff" d="M22 12.06C22 6.48 17.52 2 11.94 2S2 6.48 2 12.06c0 5 3.66 9.14 8.44 9.94v-7.03H8.4v-2.9h2.04V9.84c0-2.02 1.2-3.14 3.03-3.14.88 0 1.8.16 1.8.16v1.98h-1.01c-1 0-1.31.62-1.31 1.26v1.52h2.23l-.36 2.9h-1.87V22c4.78-.8 8.44-4.94 8.44-9.94z"/></svg>
+          </a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path fill="#ffffff" d="M22.46 6c-.77.35-1.6.58-2.46.69a4.27 4.27 0 0 0 1.87-2.36c-.83.49-1.74.84-2.71 1.03A4.25 4.25 0 0 0 12 8.24c0 .33.04.65.1.96A12.07 12.07 0 0 1 3.16 4.9a4.25 4.25 0 0 0 1.32 5.67 4.18 4.18 0 0 1-1.92-.53v.05a4.25 4.25 0 0 0 3.41 4.17c-.46.13-.95.2-1.45.2-.35 0-.7-.03-1.03-.1a4.26 4.26 0 0 0 3.97 2.95A8.53 8.53 0 0 1 2 19.55c.56.37 1.2.66 1.88.86A12 12 0 0 0 20.29 8.5c0-.18 0-.35-.01-.53A8.5 8.5 0 0 0 22.46 6z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path fill="#ffffff" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.51 5.51 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zm5.75-3.5a1.25 1.25 0 1 1-1.25 1.25A1.25 1.25 0 0 1 17.75 6z"/></svg>
+          </a>
+          <a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path fill="#ffffff" d="M3 7h5.4a3 3 0 0 1 0 6H3V7zm2 2v2h3.3a1 1 0 0 0 0-2H5zm0 4v2h3.6a1 1 0 0 0 0-2H5zM14.6 9.9c.6-.8 1.5-1.3 2.7-1.3 2.3 0 3.7 1.7 3.7 4.1V13h-5.7c.1 1 .9 1.7 2.1 1.7.8 0 1.4-.3 1.8-.8l1.5 1.1c-.7 1-1.8 1.6-3.4 1.6-2.4 0-4-1.6-4-4 0-1 .3-1.9.8-2.5zm3-3.9h-3v-1h3v1zm-1.8 3c-1.1 0-1.7.8-1.8 1.6h3.7c-.1-.9-.7-1.6-1.9-1.6z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
